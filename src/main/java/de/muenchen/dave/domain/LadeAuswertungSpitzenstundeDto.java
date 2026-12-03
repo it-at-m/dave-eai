@@ -14,7 +14,7 @@ import org.apache.camel.dataformat.bindy.annotation.DataField;
 @EqualsAndHashCode
 @ToString
 @CsvRecord(generateHeaderColumns = true, separator = ";", crlf = "UNIX")
-public class LadeAuswertungSpitzenstundeDTO {
+public class LadeAuswertungSpitzenstundeDto {
 
     @DataField(pos = 1, columnName = "VON")
     private Integer von;
