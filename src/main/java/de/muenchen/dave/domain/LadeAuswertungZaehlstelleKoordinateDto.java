@@ -14,7 +14,7 @@ import org.apache.camel.dataformat.bindy.annotation.DataField;
 @EqualsAndHashCode
 @ToString
 @CsvRecord(generateHeaderColumns = true, separator = ";", crlf = "UNIX")
-public class LadeAuswertungZaehlstelleKoordinateDTO {
+public class LadeAuswertungZaehlstelleKoordinateDto {
 
     @DataField(pos = 1, columnName = "ZAEHLSTELLE_NUMMER")
     private String nummer;

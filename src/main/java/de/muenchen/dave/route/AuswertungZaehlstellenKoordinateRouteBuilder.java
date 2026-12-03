@@ -1,6 +1,6 @@
 package de.muenchen.dave.route;
 
-import de.muenchen.dave.domain.LadeAuswertungZaehlstelleKoordinateDTO;
+import de.muenchen.dave.domain.LadeAuswertungZaehlstelleKoordinateDto;
 import de.muenchen.dave.security.TokenProvider;
 import org.apache.camel.Exchange;
 import org.apache.camel.builder.RouteBuilder;
@@ -22,9 +22,9 @@ public class AuswertungZaehlstellenKoordinateRouteBuilder extends RouteBuilder {
 
     private static final String HEADER_VALUE_CONTENT_TYPE_TEXT_CSV = "text/csv";
 
-    private final ListJacksonDataFormat json = new ListJacksonDataFormat(LadeAuswertungZaehlstelleKoordinateDTO.class);
+    private final ListJacksonDataFormat json = new ListJacksonDataFormat(LadeAuswertungZaehlstelleKoordinateDto.class);
 
-    private final BindyCsvDataFormat csv = new BindyCsvDataFormat(LadeAuswertungZaehlstelleKoordinateDTO.class);
+    private final BindyCsvDataFormat csv = new BindyCsvDataFormat(LadeAuswertungZaehlstelleKoordinateDto.class);
 
     private final TokenProvider backendTokenProvider;
 
