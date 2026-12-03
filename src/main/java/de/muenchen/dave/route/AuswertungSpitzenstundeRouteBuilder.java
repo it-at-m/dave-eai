@@ -1,6 +1,6 @@
 package de.muenchen.dave.route;
 
-import de.muenchen.dave.domain.LadeAuswertungSpitzenstundeDTO;
+import de.muenchen.dave.domain.LadeAuswertungSpitzenstundeDto;
 import de.muenchen.dave.security.TokenProvider;
 import org.apache.camel.Exchange;
 import org.apache.camel.builder.RouteBuilder;
@@ -22,9 +22,9 @@ public class AuswertungSpitzenstundeRouteBuilder extends RouteBuilder {
 
     private static final String HEADER_VALUE_CONTENT_TYPE_TEXT_CSV = "text/csv";
 
-    private final ListJacksonDataFormat json = new ListJacksonDataFormat(LadeAuswertungSpitzenstundeDTO.class);
+    private final ListJacksonDataFormat json = new ListJacksonDataFormat(LadeAuswertungSpitzenstundeDto.class);
 
-    private final BindyCsvDataFormat csv = new BindyCsvDataFormat(LadeAuswertungSpitzenstundeDTO.class);
+    private final BindyCsvDataFormat csv = new BindyCsvDataFormat(LadeAuswertungSpitzenstundeDto.class);
 
     private final TokenProvider backendTokenProvider;
 
